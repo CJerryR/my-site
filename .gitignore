@@ -1,0 +1,32 @@
+# Local verification output
+verification/
+**/chrome-profile*/
+**/CrashpadMetrics-active.pma
+**/BrowserMetrics-spare.pma
+*.log
+
+# Private/local materials
+materials/
+archive/
+profile/
+.agents/
+
+# Runtime / dependency caches
+node_modules/
+.cache/
+.parcel-cache/
+dist/
+build/
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp

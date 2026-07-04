@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>陈家锐 | Huashu Design Personal Site</title>
+  <meta name="description" content="陈家锐的高完成度个人网站样机：项目、能力、经历、生活与联系方式。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__line"></div>
+    <div class="preloader__meta">
+      <span>CHEN JIARUI</span>
+      <span>PORTFOLIO SYSTEM</span>
+    </div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand magnetic" href="#top" aria-label="回到首页">
+      <span class="brand__mark">CJ</span>
+      <span class="brand__text">Chen Jiarui</span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a class="magnetic" href="#work">项目</a>
+      <a class="magnetic" href="#system">能力</a>
+      <a class="magnetic" href="#story">经历</a>
+      <a class="magnetic" href="#contact">联系</a>
+    </nav>
+    <button class="icon-btn magnetic" id="menuToggle" type="button" aria-label="打开导航" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="mobile-panel" id="mobilePanel" aria-label="移动导航">
+    <a href="#work">项目</a>
+    <a href="#system">能力</a>
+    <a href="#story">经历</a>
+    <a href="#contact">联系</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero section-pad" aria-labelledby="hero-title">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero__noise" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">NKU CS · Product-minded Engineer · Xi'an to Tianjin</p>
+          <h1 class="hero-title" id="hero-title" aria-label="陈家锐，计算机科学学生与创造者">
+            <span class="title-line reveal">CHEN</span>
+            <span class="title-line title-line--accent reveal">JIARUI</span>
+            <span class="title-cn reveal">把想法做成能被使用的作品。</span>
+          </h1>
+          <p class="hero-lede reveal">
+            南开大学计算机科学与技术在读。关注前端体验、系统工程、交互视觉与可解释的产品表达。
+            我把作品、经历和生活节奏放进同一个叙事系统里，让访问者快速理解我能做什么、如何做事。
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn--primary magnetic" href="#work">
+              <span class="btn__icon" aria-hidden="true">↘</span>
+              查看作品
+            </a>
+            <a class="btn btn--ghost magnetic" href="#contact">
+              <span class="btn__icon" aria-hidden="true">@</span>
+              联系合作
+            </a>
+          </div>
+        </div>
+
+        <aside class="identity-deck reveal" aria-label="个人视觉身份">
+          <div class="deck-card deck-card--profile">
+            <span class="deck-label">Profile</span>
+            <div class="profile-orbit" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="avatar-core">CJ</div>
+            <p>Software / Visual / Systems</p>
+          </div>
+          <div class="deck-card deck-card--signal">
+            <span class="deck-label">Signal</span>
+            <svg viewBox="0 0 420 180" role="img" aria-label="成长轨迹图形">
+              <path class="signal-grid" d="M20 150H400M20 110H400M20 70H400M20 30H400"/>
+              <path class="signal-path" d="M24 142C74 126 84 86 130 98C176 110 168 38 226 52C280 65 282 118 330 78C356 56 374 44 400 38"/>
+              <circle cx="226" cy="52" r="6"/>
+              <circle cx="400" cy="38" r="6"/>
+            </svg>
+          </div>
+          <div class="deck-card deck-card--terminal">
+            <span class="deck-label">Now</span>
+            <code>status: building</code>
+            <code>focus: portfolio v1</code>
+            <code>mode: precise + fast</code>
+          </div>
+        </aside>
+      </div>
+      <div class="hero-stats reveal" aria-label="关键数据">
+        <div><span data-count="3.82">0</span><small>GPA sample</small></div>
+        <div><span data-count="6">0</span><small>featured projects</small></div>
+        <div><span data-count="2026">0</span><small>graduation target</small></div>
+        <div><span data-count="12">0</span><small>stack modules</small></div>
+      </div>
+    </section>
+
+    <section class="marquee-band" aria-label="个人关键词">
+      <div class="marquee-track">
+        <span>CODE</span><span>INTERACTION</span><span>SYSTEMS</span><span>RUNNING</span><span>PHOTOGRAPHY</span><span>PRODUCT</span>
+        <span>CODE</span><span>INTERACTION</span><span>SYSTEMS</span><span>RUNNING</span><span>PHOTOGRAPHY</span><span>PRODUCT</span>
+      </div>
+    </section>
+
+    <section class="manifesto section-pad">
+      <div class="section-kicker reveal">Personal Operating System</div>
+      <p class="manifesto__text reveal">
+        我希望这个网站不像简历的复制件，而像一个可探索的个人系统：
+        它展示做过什么、为什么这样做、如何解决问题，也留下足够鲜明的审美记忆点。
+      </p>
+    </section>
+
+    <section class="work section-pad" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker reveal">Selected Work</p>
+          <h2 id="work-title" class="section-title reveal">项目不是列表，是证据。</h2>
+        </div>
+        <p class="section-copy reveal">每个项目用背景、方法、贡献和结果指标来讲清楚，访问者看到的不只是标题，而是你的判断力。</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal" data-tilt>
+          <div class="project-visual visual-a" aria-hidden="true">
+            <svg viewBox="0 0 520 320">
+              <rect x="26" y="34" width="468" height="252" rx="8"/>
+              <path d="M64 244H456M86 218L156 160L220 192L302 104L390 132"/>
+              <circle cx="302" cy="104" r="12"/>
+            </svg>
+          </div>
+          <p class="project-tag">Data Product</p>
+          <h3>Field Evidence Dashboard</h3>
+          <p>把分散记录转化为可检索、可展示、可复盘的数据面板，强调信息密度与现场证据链。</p>
+          <a class="text-link magnetic" href="#contact">了解案例</a>
+        </article>
+
+        <article class="project-card reveal" data-tilt>
+          <div class="project-visual visual-b" aria-hidden="true">
+            <svg viewBox="0 0 520 320">
+              <path d="M60 240C94 122 154 80 228 122C298 162 330 74 452 92"/>
+              <path d="M76 250H446"/>
+              <rect x="92" y="72" width="84" height="48" rx="6"/>
+              <rect x="286" y="196" width="118" height="48" rx="6"/>
+            </svg>
+          </div>
+          <p class="project-tag">Interactive Web</p>
+          <h3>3D Track Portfolio</h3>
+          <p>用 WebGL/Canvas 与静态降级方案表达个人轨迹，让页面在强视觉和可访问性之间保持平衡。</p>
+          <a class="text-link magnetic" href="#contact">了解案例</a>
+        </article>
+
+        <article class="project-card reveal" data-tilt>
+          <div class="project-visual visual-c" aria-hidden="true">
+            <svg viewBox="0 0 520 320">
+              <rect x="64" y="68" width="150" height="184" rx="8"/>
+              <rect x="238" y="68" width="218" height="74" rx="8"/>
+              <rect x="238" y="166" width="218" height="86" rx="8"/>
+              <path d="M92 216L128 146L162 190L186 132"/>
+            </svg>
+          </div>
+          <p class="project-tag">Toolkit</p>
+          <h3>Study System Kit</h3>
+          <p>把课程、考试、项目计划和复盘整理成可维护系统，适合展示你的学习方法和工程习惯。</p>
+          <a class="text-link magnetic" href="#contact">了解案例</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="horizontal-story" aria-label="横向作品叙事">
+      <div class="hscroll" id="hscroll">
+        <div class="hscroll__track" id="hscrollTrack">
+          <article class="h-panel h-panel--intro">
+            <p class="section-kicker">Case Notes</p>
+            <h2>把你的项目拆成可读的决策过程。</h2>
+          </article>
+          <article class="h-panel">
+            <span>01</span>
+            <h3>Problem</h3>
+            <p>项目为什么值得做，原本的痛点是什么。</p>
+          </article>
+          <article class="h-panel">
+            <span>02</span>
+            <h3>System</h3>
+            <p>架构、数据流、关键交互和你负责的部分。</p>
+          </article>
+          <article class="h-panel">
+            <span>03</span>
+            <h3>Impact</h3>
+            <p>可量化结果、用户反馈、代码质量或学习产出。</p>
+          </article>
+          <article class="h-panel h-panel--end">
+            <h3>Built to evolve</h3>
+            <p>每一次课程、项目、实习和作品发布，都可以继续补进这个系统。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="system section-pad" id="system" aria-labelledby="system-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker reveal">Capability System</p>
+          <h2 id="system-title" class="section-title reveal">能力要能被理解，也要能被相信。</h2>
+        </div>
+      </div>
+
+      <div class="system-layout">
+        <div class="skill-orbit reveal" aria-label="能力雷达">
+          <div class="orbit-ring ring-1"></div>
+          <div class="orbit-ring ring-2"></div>
+          <div class="orbit-ring ring-3"></div>
+          <span style="--a:12deg">Frontend</span>
+          <span style="--a:72deg">UX</span>
+          <span style="--a:136deg">Systems</span>
+          <span style="--a:214deg">Data</span>
+          <span style="--a:292deg">Writing</span>
+          <strong>CJ</strong>
+        </div>
+
+        <div class="capability-tabs reveal">
+          <div class="tab-list" role="tablist" aria-label="能力分类">
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="build">构建</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="think">思考</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="ship">交付</button>
+          </div>
+          <div class="tab-panel is-active" data-panel="build">
+            <h3>从界面到系统</h3>
+            <p>HTML/CSS/JS、交互动效、可访问性、响应式布局、静态部署，以及必要时的 WebGL/Canvas 表达。</p>
+          </div>
+          <div class="tab-panel" data-panel="think">
+            <h3>从问题到结构</h3>
+            <p>把模糊需求拆成信息架构、任务流、数据模型和可验证的迭代计划。</p>
+          </div>
+          <div class="tab-panel" data-panel="ship">
+            <h3>从想法到上线</h3>
+            <p>重视可维护文件结构、边界清晰的实现、真实设备验证和面向用户的细节收尾。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story section-pad" id="story" aria-labelledby="story-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker reveal">Timeline</p>
+          <h2 id="story-title" class="section-title reveal">一条更像成长路线的简历。</h2>
+        </div>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span>2023</span>
+          <h3>进入南开 CS</h3>
+          <p>建立计算机基础、课程项目与个人工具链，开始把学习过程产品化记录。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2024</span>
+          <h3>项目意识成型</h3>
+          <p>从完成作业转向设计可展示、可复用、可解释的作品，积累前端和系统实践。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2025</span>
+          <h3>个人品牌整理</h3>
+          <p>把学业、项目、兴趣和视觉风格整合为统一叙事，提升作品集表达能力。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2026</span>
+          <h3>面向机会发布</h3>
+          <p>用真实案例、结果指标和清晰联系方式，让网站成为申请、合作和展示入口。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="life section-pad" aria-labelledby="life-title">
+      <p class="section-kicker reveal">Off Screen</p>
+      <h2 id="life-title" class="section-title reveal">技术之外，保留人的质感。</h2>
+      <div class="life-grid">
+        <article class="life-tile reveal">
+          <span>Running</span>
+          <h3>跑步</h3>
+          <p>节奏、耐心和复盘，和写代码很像。</p>
+        </article>
+        <article class="life-tile reveal">
+          <span>Photo</span>
+          <h3>摄影</h3>
+          <p>训练观察力，也训练取舍。</p>
+        </article>
+        <article class="life-tile reveal">
+          <span>Simulator</span>
+          <h3>模拟器</h3>
+          <p>对系统反馈、参数和手感保持敏感。</p>
+        </article>
+        <article class="life-tile reveal">
+          <span>Food</span>
+          <h3>城市味觉</h3>
+          <p>从西安到天津，记录生活的坐标。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact section-pad" id="contact">
+    <div>
+      <p class="section-kicker reveal">Contact</p>
+      <h2 class="contact-title reveal">让这个网站成为你的下一次自我介绍。</h2>
+    </div>
+    <div class="contact-actions reveal">
+      <a class="btn btn--primary magnetic" href="mailto:jiarui@nankai.edu.cn">
+        <span class="btn__icon" aria-hidden="true">@</span>
+        jiarui@nankai.edu.cn
+      </a>
+      <button class="btn btn--ghost magnetic" type="button" id="copyMail" data-mail="jiarui@nankai.edu.cn">
+        <span class="btn__icon" aria-hidden="true">⧉</span>
+        复制邮箱
+      </button>
+    </div>
+    <div class="footer-row">
+      <span>CHEN JIARUI / HUASHU DESIGN BUILD</span>
+      <span>Portfolio system v1</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
