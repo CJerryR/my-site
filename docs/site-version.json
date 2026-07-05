@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "codename": "huashu-original-enhance",
+  "baseline": "0.1.0",
+  "channel": "feature/v0.2.0-huashu-design",
+  "pages": {
+    "home": "/",
+    "huashuDesign": "/huashu-design/"
+  }
+}

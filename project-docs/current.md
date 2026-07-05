@@ -2,18 +2,20 @@
 
 ## Current Task
 
-整理项目文件夹，建立单一 Git 仓库工作流，并为后续个人网站开发固定操作规则。
+实施 `site v0.2.0`：在同一版本流中保留原站，并将 `docs/huashu-design/` 重建为原版 `Volt Telemetry` 的个人化增强实验页。
 
 ## Active Source
 
 - 网站源码：`docs/`
 - 当前实验页：`docs/huashu-design/`
+- 当前版本：`0.2.0`
+- 当前分支：`feature/v0.2.0-huashu-design`
 - 工作流文档：`project-docs/workflow.md`
 - AI 操作规则：`AGENTS.md`
 
 ## Current Design Direction
 
-`/huashu-design/` 后续应基于原版 `Volt Telemetry` 增强，而不是继续通用商业作品集方向。定位为“学生创作者个人网站”。
+`/huashu-design/` 基于原版 `Volt Telemetry` 增强，而不是继续通用商业作品集方向。定位为“学生创作者个人网站”，强化 Now、Field Notes、Archive Strip、项目车库和终端彩蛋。
 
 ## Migration Status
 
@@ -24,21 +26,14 @@
 - 旧 `_inbox/`、`_outbox/` 已迁移到 `materials/`。
 - 旧 `_archive/` 已迁移到 `archive/2026-07-05-pre-migration/legacy-archive/`。
 - 空的无效 `.git/` 已归档到 `archive/2026-07-05-pre-migration/invalid-empty-git-dir/`。
-- 新 Git 仓库已初始化，当前分支为 `main`，尚未创建首次提交。
+- 新 Git 仓库已初始化，`main` 已有 `v0.1.0` 基线标签。
+- 当前开发在 `feature/v0.2.0-huashu-design` 分支，不推送 GitHub，等本地验证完成后再决定是否合并/发布。
 
 ## Git Notes
 
-当前全局 Git 身份中：
-
-- `user.name` = `CJerryR`
-- `user.email` 当前像是一个 GitHub URL，不适合作为提交邮箱。
-
-因此本次整理没有自动创建 commit。首次提交前建议先设置本仓库本地身份：
-
-```powershell
-git config user.name "CJerryR"
-git config user.email "你的邮箱"
-```
+- `v0.1.0`：整理后的稳定基线。
+- `v0.2.0`：`huashu-design` 原版增强实验版本，和原站共享同一版本号记录。
+- 未经用户明确说“push / 推送 / 同步到 GitHub”，不执行 `git push`。
 
 ## Privacy Notes
 
@@ -48,9 +43,9 @@ git config user.email "你的邮箱"
 
 ## Next Suggested Work
 
-1. 设置正确 Git 邮箱，并提交整理后的 Git 仓库。
-2. 重建 `docs/huashu-design/`，让它成为原版增强版。
-3. 用 `project-docs/content-checklist.md` 补真实项目、链接和个人素材。
+1. 验证 `docs/` 主要页面和 `docs/huashu-design/` 桌面/移动端布局。
+2. 本地提交并打 `v0.2.0` 标签，不推送。
+3. 用户填写 `materials/inbox/personal-info-template.md` 后，再把标记为公开的信息同步进页面。
 
 ## Verification Notes
 
@@ -60,3 +55,4 @@ git config user.email "你的邮箱"
 - `docs/index.html` 可本地预览。
 - `docs/huashu-design/index.html` 可本地预览。
 - `verification/` 不出现在 Git 待提交列表中。
+- v0.2.0 已通过本地 HTTP 访问检查；最终移动端截图输出在 `verification/v0.2.0-final/`。

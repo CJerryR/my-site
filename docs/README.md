@@ -82,7 +82,7 @@ curl -Lo assets/vendor/three.module.js https://cdn.jsdelivr.net/npm/three@0.160.
 | 终端彩蛋文案 | `assets/js/main.js` 中 `FILES` 对象 |
 | 主题色 | `assets/css/main.css` 顶部 `:root` 变量（改 `--volt` 一键换主色） |
 | 3D 赛道形状 | `assets/js/track3d.js` 顶部 `PTS` 控制点数组（XZ 坐标） |
-| 备案号 | 各页页脚「津ICP备…（占位）」 |
+| 页脚公开说明 | 各页页脚 `PUBLIC PROFILE DRAFT` |
 
 ## 五、关于"禁止滚轮缩放 + 适配窗口宽度"
 
@@ -103,7 +103,7 @@ Nginx 片段：
 ```nginx
 server {
     listen 80;
-    server_name example.com;
+    server_name site.local;
     root /var/www/chenjiarui-site;
     index index.html;
     location ~* \.(css|js|woff2)$ { expires 30d; }

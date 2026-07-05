@@ -3,6 +3,7 @@
    ═══════════════════════════════════════════════ */
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.body.classList.add('loaded');
 
   /* ── 禁止滚轮/触控板捏合缩放（布局已全程流体适配窗口宽度）── */
   addEventListener('wheel', e => { if (e.ctrlKey) e.preventDefault(); }, { passive: false });
@@ -31,13 +32,15 @@
   const openBtn = document.getElementById('menuOpen');
   if (overlay && openBtn) {
     const closeBtn = document.getElementById('menuClose');
+    const mobileOpenBtn = document.getElementById('menuOpenMobile');
+    const openBtns = [openBtn, mobileOpenBtn].filter(Boolean);
     const setMenu = open => {
       overlay.classList.toggle('open', open);
-      openBtn.setAttribute('aria-expanded', open);
+      openBtns.forEach(btn => btn.setAttribute('aria-expanded', open));
       document.documentElement.style.overflow = open ? 'hidden' : '';
       (open ? closeBtn : openBtn).focus();
     };
-    openBtn.addEventListener('click', () => setMenu(true));
+    openBtns.forEach(btn => btn.addEventListener('click', () => setMenu(true)));
     closeBtn.addEventListener('click', () => setMenu(false));
     addEventListener('keydown', e => {
       if (e.key === 'Escape' && overlay.classList.contains('open')) setMenu(false);
@@ -85,7 +88,7 @@
     const FILES = {
       'about.txt' : '陈家锐 / Chen Jiarui — 西安人，南开大学计算机科学与技术 2023 级。\n白天写代码，晚上跑海河。相信好品味是可以训练的。',
       'now.txt'   : '正在做：操作系统期末复习 · 个人站 v2 · 蓝桥杯国赛备战',
-      'links.txt' : 'github.com/chenjiarui(占位) · mail: jiarui@nankai.edu.cn(占位)',
+      'links.txt' : 'github.com/CJerryR · public contact links pending',
     };
     const HELP = '可用命令: <span class="v">help</span>  <span class="v">ls</span>  <span class="v">cat &lt;file&gt;</span>  <span class="v">whoami</span>  <span class="v">clear</span>  <span class="v">sudo make me a podium</span>';
     const print = (h='') => { screen.innerHTML += h + '\n'; screen.scrollTop = screen.scrollHeight; };
