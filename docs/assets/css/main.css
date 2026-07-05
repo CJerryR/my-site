@@ -60,7 +60,7 @@ body.light .topbar.scrolled{background:rgba(242,240,231,.78)}
 .logo .l2{font-family:'Archivo';font-weight:800;font-size:1.42rem;letter-spacing:.06em}
 .mark{position:absolute;left:50%;transform:translateX(-50%);width:2.4rem;height:2.4rem}
 .mark svg{width:100%;height:100%}
-.mark path{fill:currentColor}
+.mark path{fill:none}
 .tb-spacer{margin-left:auto}
 
 /* ── 按钮（三种） ── */
