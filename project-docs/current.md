@@ -4,7 +4,7 @@
 
 实施 `site v0.2.0`：在同一版本流中保留原站，并将 `docs/huashu-design/` 重建为原版 `Volt Telemetry` 的个人化增强实验页。
 
-当前追加修正：替换细线框按钮体系，修复顶部 JC 标志被 CSS 填充成黑块的问题，并统一顶部简历入口为 `RESUME`。
+当前追加修正：替换细线框按钮体系，修复顶部 CJ 标志被 CSS 填充成黑块的问题，并统一顶部简历入口为 `RESUME`。
 
 ## Active Source
 
