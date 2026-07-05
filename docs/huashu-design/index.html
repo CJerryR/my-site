@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>陈家锐 - Huashu Design v0.2.0</title>
-  <meta name="description" content="陈家锐个人网站 v0.2.0，基于 Volt Telemetry 的原版增强实验页。">
+  <title>Chen Jiarui - Huashu Design v0.2.0</title>
+  <meta name="description" content="Huashu Design v0.2.0 experiment for Chen Jiarui's personal site.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=Caveat:wght@700&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet">
@@ -14,31 +14,31 @@
   <div class="progress" aria-hidden="true"></div>
 
   <header class="topbar">
-    <a class="logo" href="../index.html" aria-label="返回正式首页">
+    <a class="logo" href="../index.html" aria-label="Home">
       <span class="l1 serif">CHEN</span>
       <span class="l2">JIARUI</span>
     </a>
     <span class="mark" aria-hidden="true">
       <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="square"><path d="M34 10 H14 V54 H34"/><path d="M52 10 V40 a10 10 0 0 1 -20 0"/></g></svg>
     </span>
-    <nav class="nav-mini" aria-label="页面导航">
+    <nav class="nav-mini" aria-label="Page navigation">
       <a href="#now">Now</a>
       <a href="#notes">Notes</a>
       <a href="#archive">Archive</a>
     </nav>
-    <a class="btn btn--volt" href="../calendar.html">简历 Resume</a>
-    <button class="btn btn--sq" id="menuOpen" type="button" aria-label="打开菜单" aria-expanded="false">≡</button>
+    <a class="btn btn--volt" href="../calendar.html">Resume</a>
+    <button class="btn btn--sq" id="menuOpen" type="button" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
   </header>
 
   <main>
     <section class="hero" id="top" aria-labelledby="hero-title">
       <svg class="topo" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <path d="M-40 120 C 240 40 420 220 720 150 S 1180 60 1480 160"/>
-        <path d="M-40 220 C 260 140 440 320 740 250 S 1200 160 1480 260"/>
-        <path d="M-40 340 C 280 260 460 440 760 370 S 1220 280 1480 380"/>
-        <path d="M-40 480 C 240 420 480 600 780 520 S 1240 420 1480 520"/>
-        <path d="M-40 620 C 260 560 500 740 800 660 S 1260 560 1480 660"/>
-        <path d="M-40 760 C 280 700 520 880 820 800 S 1280 700 1480 800"/>
+        <path d="M-40 240 C 260 140 440 320 760 250 S 1200 160 1480 280"/>
+        <path d="M-40 420 C 280 330 500 540 820 450 S 1260 320 1480 520"/>
+        <path d="M-40 680 C 260 610 520 820 840 720 S 1280 590 1480 760"/>
       </svg>
 
       <div class="hero-grid">
@@ -46,104 +46,102 @@
           <div class="keycap rise" aria-hidden="true">
             <svg viewBox="0 0 120 110"><g fill="none" stroke="var(--olive)" stroke-width="3"><rect x="10" y="8" width="100" height="78" rx="8"/><rect x="24" y="20" width="72" height="50" rx="6" fill="#E3E1D4"/><path d="M16 86 l8 16 h72 l8 -16"/><text x="60" y="55" text-anchor="middle" font-family="Anton" font-size="34" fill="var(--olive)" stroke="none">C</text></g></svg>
           </div>
-          <p class="eyebrow rise">site v0.2.0 · huashu original enhance</p>
+          <p class="eyebrow rise">EPEE / ICPC / LIFE - v0.2.0</p>
           <h1 id="hero-title">
             <span class="row1 disp rise d1">CHEN JIARUI</span>
-            <span class="row2 serif rise d2">西安 <em>→</em> 南开 · 2026</span>
+            <span class="row2 serif rise d2">attack <em>with</em> clarity</span>
           </h1>
           <img class="sig sig-img" src="../assets/img/cjerryr-signature.png" alt="" aria-hidden="true">
         </div>
 
-        <aside class="pitwall rise d3" aria-label="当前状态">
+        <aside class="pitwall rise d3" aria-label="Current profile">
           <div class="race-card">
-            <span class="label">Current Lap</span>
-            <strong>个人站 v0.2.0</strong>
-            <p>把原版从“好看的页面”推进成一套能继续长大的个人档案。</p>
+            <span class="label">Profile</span>
+            <strong>FENCE / CODE / LIVE</strong>
+            <p>Personal v0.2.0 branch stream.</p>
           </div>
           <div class="mini-grid">
+            <div><span class="label">Weapon</span><b>EPEE</b></div>
+            <div><span class="label">Contest</span><b>ICPC</b></div>
             <div><span class="label">Base</span><b>NKU CS</b></div>
-            <div><span class="label">Mode</span><b>Build</b></div>
-            <div><span class="label">Hometown</span><b>XI'AN</b></div>
-            <div><span class="label">Track</span><b>Tianjin</b></div>
+            <div><span class="label">Mode</span><b>LIFE</b></div>
           </div>
         </aside>
       </div>
 
       <div class="hero-sub">
-        <p class="intro rise d3">南开大学计算机科学与技术在读。白天写代码，晚上跑海河；把课程、项目、城市和生活节奏都放进同一个赛道系统里。</p>
-        <a class="btn rise d4" href="#now">进入当前圈速 <span class="arr">↘</span></a>
-        <a class="btn rise d4" href="../index.html">返回原版首页 <span class="arr">↗</span></a>
+        <p class="intro rise d3">Sharper. Heavier. Personal.</p>
+        <a class="btn rise d4" href="#now">View Now</a>
+        <a class="btn rise d4" href="../index.html">Official Home</a>
       </div>
     </section>
 
     <div class="marquee disp" aria-hidden="true">
       <div class="lane">
-        <span>CHEN JIARUI · NKU CS · CODE · RUNNING · CAMERA · CIRCUITS · XI'AN TO TIANJIN · SITE v0.2.0 ·</span>
-        <span>CHEN JIARUI · NKU CS · CODE · RUNNING · CAMERA · CIRCUITS · XI'AN TO TIANJIN · SITE v0.2.0 ·</span>
+        <span>CHEN JIARUI / EPEE / ICPC / NKU CS / FENCING / ALGORITHMS / LIFE / SITE v0.2.0 /</span>
+        <span>CHEN JIARUI / EPEE / ICPC / NKU CS / FENCING / ALGORITHMS / LIFE / SITE v0.2.0 /</span>
       </div>
     </div>
 
-    <section class="otot" aria-label="on track and off track">
+    <section class="otot" aria-label="Primary paths">
       <a class="ot ot--on reveal" href="../on-track.html">
-        <svg viewBox="0 0 320 140" aria-hidden="true"><path d="M266 106 H86 C54 106 32 92 32 70 C32 52 60 48 86 52 C118 56 114 30 150 26 H210 C236 26 228 52 254 56 C282 60 292 74 288 88 C284 102 276 106 266 106Z"/></svg>
-        <span class="label">On Track</span>
-        <h2 class="disp">学业、项目、下一场考试。</h2>
-        <p>保留原版的赛道感，但把课程、作品、复盘和长期目标讲得更像我自己。</p>
+        <svg viewBox="0 0 320 140" aria-hidden="true"><path d="M28 104 C94 18 166 128 226 46 S284 34 304 90"/></svg>
+        <span class="label">Arena</span>
+        <h2 class="disp">Fencing, ICPC, build log.</h2>
+        <p>The public side of training, algorithms, and work in progress.</p>
       </a>
       <a class="ot ot--off reveal" href="../off-track.html">
-        <svg viewBox="0 0 320 140" aria-hidden="true"><g><ellipse cx="160" cy="72" rx="126" ry="46"/><ellipse cx="160" cy="72" rx="86" ry="30"/><path d="M110 78 h100 a50 28 0 0 1 -100 0z"/><path d="M132 72 c6 -24 10 -30 14 -42 M158 72 c5 -22 12 -30 18 -42 M186 72 c2 -20 10 -28 18 -36"/></g></svg>
-        <span class="label">Off Track</span>
-        <h2 class="serif">跑步、摄影、模拟器和一碗面。</h2>
-        <p>个人网站不能只有履历，也要留下生活的纹理和一些真实的偏爱。</p>
+        <svg viewBox="0 0 320 140" aria-hidden="true"><g><ellipse cx="160" cy="72" rx="126" ry="46"/><ellipse cx="160" cy="72" rx="86" ry="30"/><path d="M110 78 h100 a50 28 0 0 1 -100 0z"/></g></svg>
+        <span class="label">Life</span>
+        <h2 class="serif">Motion, light, taste.</h2>
+        <p>Less resume, more person.</p>
       </a>
     </section>
 
     <section class="now dark-section" id="now">
       <div class="section-head">
-        <p class="eyebrow reveal">Race Control</p>
-        <h2 class="disp reveal">NOW <span class="serif">正在发生</span></h2>
+        <p class="eyebrow reveal">Now</p>
+        <h2 class="disp reveal">SIGNAL <span class="serif">stack</span></h2>
       </div>
       <div class="now-grid">
         <article class="now-card reveal">
-          <span class="label">01 · Build</span>
-          <h3>个人站 v0.2.0</h3>
-          <p>把失败的商业作品集版收回，重新沿着原版视觉系统做增强。</p>
+          <span class="label">01 / Identity</span>
+          <h3>Epee first</h3>
+          <p>The main motion language is the tip of the blade, built from my own identity.</p>
         </article>
         <article class="now-card reveal">
-          <span class="label">02 · Study</span>
-          <h3>CS 基础和项目复盘</h3>
-          <p>课程不只是成绩，也会沉淀成可讲述的项目、工具和方法。</p>
+          <span class="label">02 / Contest</span>
+          <h3>ICPC brain</h3>
+          <p>Algorithm notes, problem solving, and competition records can grow here.</p>
         </article>
         <article class="now-card reveal">
-          <span class="label">03 · Life</span>
-          <h3>海河跑步路线</h3>
-          <p>用持续训练校准节奏，给脑子留一点没有屏幕的时间。</p>
+          <span class="label">03 / Site</span>
+          <h3>Public draft</h3>
+          <p>Private materials stay outside GitHub. Public assets are selected.</p>
         </article>
       </div>
     </section>
 
-    <section class="circuit dark-section" aria-labelledby="circuit-title">
+    <section class="circuit blade-map dark-section" aria-labelledby="blade-title">
       <div class="section-head section-head--row">
         <div>
-          <p class="eyebrow reveal">The Circuit</p>
-          <h2 class="disp reveal" id="circuit-title">NK-26 <span class="serif">inner map</span></h2>
+          <p class="eyebrow reveal">Blade Trace</p>
+          <h2 class="disp reveal" id="blade-title">EPEE <span class="serif">motion</span></h2>
         </div>
-        <p class="section-copy reveal">这条赛道不只做装饰：每一个标记点都可以对应课程、项目、城市和生活阶段。</p>
+        <p class="section-copy reveal">A visual replacement for the old borrowed motif: one accelerated touch, one bright line.</p>
       </div>
       <div class="track-board reveal">
-        <svg viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="NK-26 发光赛道">
+        <svg viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Epee blade-tip trace">
           <defs>
             <filter id="blurL" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter>
             <filter id="blurS" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
-            <path id="trackLine" d="M 900 540 L 340 540 C 252 540 172 524 168 484 C 164 450 226 446 292 450 L 352 454 C 412 458 424 474 472 464 C 522 454 492 428 542 408 C 568 397 602 392 642 392 L 758 392 C 790 392 786 368 818 366 L 856 366 C 888 366 884 390 916 392 L 1018 394 C 1102 396 1176 410 1178 462 C 1180 512 1092 540 1000 540 Z"/>
+            <path id="bladeLine" d="M 90 422 C 240 138 382 548 560 220 S 858 94 1036 362 S 1138 470 1210 166"/>
           </defs>
-          <use href="#trackLine" class="tk tk--halo"/><use href="#trackLine" class="tk tk--glow"/><use href="#trackLine" class="tk tk--core"/>
-          <g class="mk" transform="translate(168,484)"><line y2="-76"/><circle cy="-76" r="4"/><text x="10" y="-80">西安</text></g>
-          <g class="mk" transform="translate(472,464)"><line y2="-92"/><circle cy="-92" r="4"/><text x="10" y="-96">南开</text></g>
-          <g class="mk" transform="translate(642,392)"><line y2="-110"/><circle cy="-110" r="4"/><text x="10" y="-114">CS</text></g>
-          <g class="mk" transform="translate(916,392)"><line y2="-104"/><circle cy="-104" r="4"/><text x="10" y="-108">项目</text></g>
-          <g class="mk" transform="translate(1178,462)"><line y2="-86"/><circle cy="-86" r="4"/><text x="10" y="-90">v0.2</text></g>
-          <circle class="runner" r="6"><animateMotion dur="14s" repeatCount="indefinite"><mpath href="#trackLine"/></animateMotion></circle>
+          <use href="#bladeLine" class="tk tk--halo"/><use href="#bladeLine" class="tk tk--glow"/><use href="#bladeLine" class="tk tk--core"/>
+          <g class="mk" transform="translate(90,422)"><line y2="-76"/><circle cy="-76" r="4"/><text x="10" y="-80">EN GARDE</text></g>
+          <g class="mk" transform="translate(560,220)"><line y2="-94"/><circle cy="-94" r="4"/><text x="10" y="-98">FEINT</text></g>
+          <g class="mk" transform="translate(1036,362)"><line y2="-110"/><circle cy="-110" r="4"/><text x="10" y="-114">ATTACK</text></g>
+          <circle class="runner" r="6"><animateMotion dur="4.8s" repeatCount="indefinite"><mpath href="#bladeLine"/></animateMotion></circle>
         </svg>
       </div>
     </section>
@@ -151,36 +149,36 @@
     <section class="notes" id="notes">
       <div class="section-head">
         <p class="eyebrow reveal">Field Notes</p>
-        <h2 class="disp reveal">不是简历，<span class="serif">是一些留下来的判断。</span></h2>
+        <h2 class="disp reveal">Short <span class="serif">notes</span></h2>
       </div>
       <div class="note-grid">
-        <article class="note reveal"><span>01</span><p>我更相信能被打开、能被复盘、能继续维护的作品。</p></article>
-        <article class="note reveal"><span>02</span><p>视觉不是装饰，它应该帮访问者更快理解这个人。</p></article>
-        <article class="note reveal"><span>03</span><p>个人网站可以有成绩，但不要只剩成绩。</p></article>
-        <article class="note reveal"><span>04</span><p>从西安到天津，很多变化最终都会变成页面里的一个坐标。</p></article>
+        <article class="note reveal"><span>01</span><p>Personal sites should show taste before they explain themselves.</p></article>
+        <article class="note reveal"><span>02</span><p>Every public fact should be chosen, not leaked by accident.</p></article>
+        <article class="note reveal"><span>03</span><p>Design is part of the signal, not decoration after the fact.</p></article>
+        <article class="note reveal"><span>04</span><p>Leave room for real records, photos, and competition history.</p></article>
       </div>
     </section>
 
     <section class="hall dark-section">
       <div class="section-head">
-        <p class="eyebrow reveal">Project Garage</p>
-        <h2 class="disp reveal">WORKS <span class="serif">和一些半成品。</span></h2>
+        <p class="eyebrow reveal">Arsenal</p>
+        <h2 class="disp reveal">WORKS <span class="serif">to fill</span></h2>
       </div>
       <div class="garage">
         <article class="work-card reveal">
-          <svg viewBox="0 0 120 120" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="3"><rect x="16" y="24" width="88" height="76" rx="6"/><line x1="16" y1="45" x2="104" y2="45"/><rect x="30" y="58" width="14" height="12" fill="var(--volt)" stroke="none"/><rect x="54" y="58" width="14" height="12"/><rect x="78" y="58" width="14" height="12"/><rect x="30" y="80" width="14" height="12"/></g></svg>
-          <span class="label">Course Tool</span>
-          <h3>选课 / 计划 / 复盘</h3>
+          <svg viewBox="0 0 120 120" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="3"><path d="M20 92 L102 24"/><circle cx="98" cy="28" r="9"/><path d="M16 96 l18 -6 l-12 -12 z" fill="var(--volt)" stroke="none"/></g></svg>
+          <span class="label">Fencing</span>
+          <h3>Training notes</h3>
         </article>
         <article class="work-card reveal">
-          <svg viewBox="0 0 120 120" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="3"><polygon points="60,18 104,98 18,98"/><line x1="8" y1="52" x2="44" y2="64" stroke="var(--volt)"/><line x1="44" y1="64" x2="112" y2="34" stroke="var(--volt)"/><line x1="44" y1="64" x2="96" y2="108" stroke="var(--volt)"/></g></svg>
-          <span class="label">Graphics</span>
-          <h3>光线和几何实验</h3>
+          <svg viewBox="0 0 120 120" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="3"><circle cx="28" cy="34" r="10"/><circle cx="88" cy="34" r="10"/><circle cx="60" cy="84" r="12"/><path d="M38 38 L52 76 M78 40 L66 76 M38 34 H78"/></g></svg>
+          <span class="label">ICPC</span>
+          <h3>Algorithm archive</h3>
         </article>
         <article class="work-card reveal">
-          <svg viewBox="0 0 120 120" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="4"><path d="M44 16 c -16 0 -10 26 -24 30 v8 c 14 4 8 30 24 30"/><path d="M76 16 c 16 0 10 26 24 30 v8 c -14 4 -8 30 -24 30"/><circle cx="60" cy="58" r="4" fill="var(--volt)" stroke="none"/></g></svg>
-          <span class="label">Template</span>
-          <h3>ACM / CS 工具箱</h3>
+          <svg viewBox="0 0 120 120" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="4"><path d="M30 30 h60 v60 H30z"/><path d="M44 54 h32 M44 68 h22"/><path d="M18 18 L30 30 M102 18 L90 30 M18 102 L30 90 M102 102 L90 90" stroke="var(--volt)"/></g></svg>
+          <span class="label">Site</span>
+          <h3>Design system</h3>
         </article>
       </div>
     </section>
@@ -191,30 +189,30 @@
           <p class="eyebrow reveal">Archive Strip</p>
           <h2 class="disp reveal">TIMELINE</h2>
         </div>
-        <p class="section-copy reveal">先用轻量时间轴记录关键节点，后面再把真实项目和照片补进去。</p>
+        <p class="section-copy reveal">Keep the public record compact until verified personal content is ready.</p>
       </div>
       <div class="years">
-        <article class="year reveal"><b>2023</b><span>进入南开，开始搭自己的学习系统。</span></article>
-        <article class="year reveal"><b>2024</b><span>把课程项目做成可以展示的作品。</span></article>
-        <article class="year reveal"><b>2025</b><span>整理个人表达，重建这个网站。</span></article>
-        <article class="year reveal"><b>2026</b><span>把作品、简历和长期记录汇成一个入口。</span></article>
+        <article class="year reveal"><b>2023</b><span>NKU CS starts.</span></article>
+        <article class="year reveal"><b>2024</b><span>Training, code, and early work.</span></article>
+        <article class="year reveal"><b>2025</b><span>More contests, more structure.</span></article>
+        <article class="year reveal"><b>2026</b><span>Personal site rebuild.</span></article>
       </div>
     </section>
 
     <section class="terminal dark-section" id="contact">
       <div class="term-frame reveal">
-        <div class="bar"><span></span><span></span><span></span>jiarui.exe · site v0.2.0</div>
+        <div class="bar"><span></span><span></span><span></span>cjerryr.exe / huashu v0.2.0</div>
         <div class="screen" id="screen"></div>
-        <label class="input-line"><span>jiarui@nku:~$</span><input id="terminalInput" autocomplete="off" placeholder="help"></label>
+        <label class="input-line"><span>cjerryr@site:~$</span><input id="terminalInput" autocomplete="off" placeholder="help"></label>
       </div>
       <div class="contact-line reveal">
-        <a class="btn btn--volt" href="https://github.com/CJerryR">GitHub <span class="arr">↗</span></a>
-        <a class="btn" href="../index.html">正式首页 <span class="arr">↗</span></a>
+        <a class="btn btn--volt" href="https://github.com/CJerryR">GitHub</a>
+        <a class="btn" href="../index.html">Official Home</a>
       </div>
     </section>
   </main>
 
-  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="站点菜单">
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Site menu">
     <svg class="topo" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <path d="M-40 120 C 240 40 420 220 720 150 S 1180 60 1480 160"/>
       <path d="M-40 300 C 260 190 460 410 760 330 S 1220 220 1480 360"/>
@@ -223,23 +221,25 @@
     <div class="ov-wrap">
       <div class="ov-top">
         <a class="logo" href="#top"><span class="l1 serif">CHEN</span><span class="l2">JIARUI</span></a>
-        <button class="btn btn--sq" id="menuClose" type="button" aria-label="关闭菜单">×</button>
+        <button class="btn btn--sq" id="menuClose" type="button" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
       </div>
       <nav class="ov-nav">
-        <a class="nav-link disp" href="#top">HOME<small>首页</small></a>
-        <a class="nav-link disp" href="#now">NOW<small>当前</small></a>
-        <a class="nav-link disp" href="#notes">NOTES<small>注记</small></a>
-        <a class="nav-link disp" href="#archive">ARCHIVE<small>时间轴</small></a>
+        <a class="nav-link disp" href="#top">HOME<small>start</small></a>
+        <a class="nav-link disp" href="#now">NOW<small>signal</small></a>
+        <a class="nav-link disp" href="#notes">NOTES<small>short</small></a>
+        <a class="nav-link disp" href="#archive">ARCHIVE<small>timeline</small></a>
       </nav>
-      <p class="ov-version label">site v0.2.0 · same version flow</p>
+      <p class="ov-version label">site v0.2.0 / same version flow</p>
     </div>
   </div>
 
   <footer class="footer">
-    <div class="foot-name disp">CHEN JIARUI<span>陈 家 锐</span></div>
+    <div class="foot-name disp">CHEN JIARUI<span>EPEE / ICPC / LIFE</span></div>
     <div class="fine">
-      <span>FROM XI'AN · BUILT IN TIANJIN · VOLT TELEMETRY</span>
-      <span>SITE v0.2.0 · HUASHU ORIGINAL ENHANCE</span>
+      <span>PUBLIC PROFILE DRAFT / PRIVATE MATERIALS EXCLUDED</span>
+      <span>SITE v0.2.0 / HUASHU DESIGN</span>
     </div>
   </footer>
 
