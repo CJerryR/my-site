@@ -127,7 +127,7 @@ body.light .btn--sq{background:var(--olive);border-color:var(--olive);color:var(
 .hero-title .row2{font-size:10.5rem;color:var(--grey);letter-spacing:.01em;line-height:.95}
 body.light .hero-title .row2{color:var(--grey-d)}
 /* 签名涂鸦 */
-.sig{position:absolute;left:50%;top:47%;width:58rem;height:28rem;transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
+.sig{position:absolute;left:50%;top:47%;width:70rem;height:32rem;transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
 .sig-img{height:auto;z-index:2;transform:translate(-50%,-48%) rotate(-2deg);filter:drop-shadow(0 0 .75rem rgba(210,255,0,.5));opacity:0;clip-path:inset(0 100% 0 0)}
 .sig path{fill:none;stroke:var(--volt);stroke-width:.55rem;stroke-linecap:round;stroke-linejoin:round;
   stroke-dasharray:var(--len,2400);stroke-dashoffset:var(--len,2400)}
@@ -384,7 +384,7 @@ body.light .marquee{border-color:var(--line-l)}
   .home-hero .hero-title .row2{font-size:8.2vw;line-height:1.05}
   .keycap{width:5.2rem;margin-bottom:.5rem}
   .hero-title .row1{font-size:17vw}.hero-title .row2{font-size:15vw}
-  .sig{width:88vw;top:50%}
+  .sig{width:112vw;top:50%}
   .hero-sub{margin-top:2rem;gap:1rem;align-items:flex-start}
   .hero-sub .intro{max-width:none;font-size:1.08rem}
   .next-card{position:relative;left:auto;bottom:auto;width:auto;margin-top:1.6rem;align-self:stretch}
