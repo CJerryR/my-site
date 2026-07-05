@@ -88,7 +88,7 @@
     const FILES = {
       'about.txt' : '陈家锐 / Chen Jiarui — 西安人，南开大学计算机科学与技术 2023 级。\n白天写代码，晚上跑海河。相信好品味是可以训练的。',
       'now.txt'   : '正在做：操作系统期末复习 · 个人站 v2 · 蓝桥杯国赛备战',
-      'links.txt' : 'github.com/CJerryR · public contact links pending',
+      'links.txt' : 'GitHub · public contact links pending',
     };
     const HELP = '可用命令: <span class="v">help</span>  <span class="v">ls</span>  <span class="v">cat &lt;file&gt;</span>  <span class="v">whoami</span>  <span class="v">clear</span>  <span class="v">sudo make me a podium</span>';
     const print = (h='') => { screen.innerHTML += h + '\n'; screen.scrollTop = screen.scrollHeight; };

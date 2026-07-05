@@ -39,15 +39,16 @@ svg{display:block;max-width:100%}
 .logo .l1{font-size:1.35rem;letter-spacing:.05em}
 .logo .l2{font-weight:900;font-size:1.35rem;letter-spacing:.06em}
 .mark{position:absolute;left:50%;transform:translateX(-50%);width:2.35rem;height:2.35rem}
+.mark svg{width:100%;height:100%}.mark path{fill:none}
 .nav-mini{display:flex;gap:.2rem;margin-left:auto}
 .nav-mini a{padding:.6rem .75rem;border-radius:6px;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-d)}
 .nav-mini a:hover{background:rgba(35,40,26,.08);color:var(--olive)}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:2.9rem;padding:.78rem 1.05rem;border:1px solid currentColor;border-radius:.625rem;font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;transition:transform .3s var(--ease),background .3s,color .3s,border-color .3s}
-.btn:hover{transform:translateY(-2px);border-color:var(--olive);background:var(--olive);color:var(--bone)}
-.btn--volt{background:var(--volt);border-color:var(--volt);color:var(--ink)!important}
-.btn--volt:hover{background:var(--olive);border-color:var(--olive);color:var(--bone)!important}
-.btn--sq{width:2.9rem;padding:0;background:var(--olive);border-color:var(--olive);color:var(--bone);font-size:1.15rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.15rem;padding:.9rem 1.28rem;border:0;border-radius:.72rem;background:var(--olive);color:var(--bone);font-weight:850;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;box-shadow:0 14px 36px rgba(35,40,26,.18),inset 0 -2px 0 rgba(0,0,0,.2);transition:transform .24s var(--ease),background .24s var(--ease),color .24s var(--ease),box-shadow .24s var(--ease)}
+.btn:hover{transform:translateY(-3px);background:var(--ink);color:var(--bone);box-shadow:0 18px 46px rgba(35,40,26,.24),inset 0 -2px 0 rgba(0,0,0,.2)}
+.btn--volt{background:var(--volt);color:var(--ink)!important;box-shadow:0 16px 40px rgba(210,255,0,.26),inset 0 -2px 0 rgba(0,0,0,.16)}
+.btn--volt:hover{background:#E2FF42;color:var(--ink)!important}
+.btn--sq{width:3.15rem;min-height:3.15rem;padding:0;background:var(--olive);color:var(--bone);font-size:1.15rem}
 .arr{transform:translateY(-1px)}
 
 .hero{position:relative;min-height:100vh;padding:calc(var(--nav-h) + 2rem) var(--pad-x) 3rem;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
@@ -69,8 +70,8 @@ svg{display:block;max-width:100%}
 @keyframes sigImg{to{opacity:1;clip-path:inset(0 0 0 0)}}
 .hero-sub{position:relative;display:flex;gap:1rem;align-items:flex-end;flex-wrap:wrap;margin-top:4rem}
 .intro{max-width:48rem;margin-right:auto;font-size:1.55rem;font-weight:600;line-height:1.38}
-.pitwall{align-self:stretch;display:flex;flex-direction:column;gap:1rem}
-.race-card,.mini-grid>div{border:1px solid var(--line-l);border-radius:8px;background:rgba(242,240,231,.58);backdrop-filter:blur(8px)}
+.pitwall{position:relative;z-index:3;align-self:stretch;display:flex;flex-direction:column;gap:1rem}
+.race-card,.mini-grid>div{border:0;border-radius:8px;background:rgba(242,240,231,.72);backdrop-filter:blur(8px);box-shadow:0 22px 70px rgba(35,40,26,.12),inset 0 -2px 0 rgba(35,40,26,.1)}
 .race-card{padding:1.2rem;min-height:13rem;display:flex;flex-direction:column;justify-content:flex-end}
 .race-card strong{font-family:'Anton';font-size:2.8rem;line-height:.95;margin:.8rem 0}
 .race-card p{color:var(--grey-d);font-weight:600}
@@ -98,8 +99,8 @@ svg{display:block;max-width:100%}
 .section-head h2{font-size:5.8rem}.section-head h2 .serif{color:var(--grey);text-transform:none}
 .section-copy{max-width:28rem;color:var(--grey)}
 .now-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding:0 var(--pad-x) 6rem}
-.now-card{min-height:18rem;border:1px solid var(--line-d);border-radius:8px;padding:1.2rem;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .35s var(--ease),border-color .35s}
-.now-card:hover{transform:translateY(-6px);border-color:var(--volt)}
+.now-card{min-height:18rem;border:0;border-radius:8px;padding:1.2rem;display:flex;flex-direction:column;justify-content:flex-end;background:rgba(242,240,231,.08);box-shadow:0 24px 78px rgba(0,0,0,.18),inset 0 -2px 0 rgba(0,0,0,.18);transition:transform .35s var(--ease),background .35s}
+.now-card:hover{transform:translateY(-6px);background:rgba(210,255,0,.15)}
 .now-card h3{font-size:2.1rem;margin:.8rem 0}.now-card p{color:var(--grey)}
 
 .track-board{height:55vh;min-height:30rem;margin-inline:var(--pad-x);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);display:grid;place-items:center}
@@ -110,13 +111,13 @@ svg{display:block;max-width:100%}
 
 .notes{background:var(--bone);color:var(--olive);padding-bottom:6rem}
 .note-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-inline:var(--pad-x)}
-.note{min-height:20rem;border:1px solid var(--line-l);border-radius:8px;padding:1.2rem;display:flex;flex-direction:column;justify-content:space-between;background:rgba(233,231,220,.55)}
+.note{min-height:20rem;border:0;border-radius:8px;padding:1.2rem;display:flex;flex-direction:column;justify-content:space-between;background:#FBFAF2;box-shadow:0 24px 72px rgba(35,40,26,.1),inset 0 -2px 0 rgba(35,40,26,.1)}
 .note span{font-family:'Anton';font-size:4rem;color:var(--volt);-webkit-text-stroke:1px var(--olive)}
 .note p{font-size:1.25rem;font-weight:700;line-height:1.35}
 
 .garage{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding:0 var(--pad-x) 6rem}
-.work-card{aspect-ratio:1/1.08;border:1px solid var(--line-d);border-radius:8px;padding:1.1rem;display:flex;flex-direction:column;justify-content:flex-end;color:var(--bone);transition:transform .35s var(--ease),border-color .35s}
-.work-card:hover{transform:translateY(-6px);border-color:var(--volt)}
+.work-card{aspect-ratio:1/1.08;border:0;border-radius:8px;padding:1.1rem;display:flex;flex-direction:column;justify-content:flex-end;color:var(--bone);background:rgba(242,240,231,.08);box-shadow:0 24px 78px rgba(0,0,0,.18),inset 0 -2px 0 rgba(0,0,0,.18);transition:transform .35s var(--ease),background .35s}
+.work-card:hover{transform:translateY(-6px);background:rgba(210,255,0,.15)}
 .work-card svg{width:45%;margin:auto;color:var(--bone)}
 .work-card h3{font-size:1.55rem;margin-top:.55rem}
 
